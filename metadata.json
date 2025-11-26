@@ -1,0 +1,7 @@
+{
+  "name": "AeroFly",
+  "description": "A dual-role application for farmers to book drone spraying services and for service providers to manage those bookings. It features booking management, live tracking, and media sharing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
